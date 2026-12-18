@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f5f0ff; /* lightest purple */
+}
+
+header {
+    background-color: #a85a72; /* light burgundy */
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    display: inline-block;
+}
+
+nav a:hover {
+    background-color: #ffd9c2; /* peach */
+    color: #a85a72;
+}
+
+.container {
+    background-color: #F8F4FF;
+    width: 80%;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+    border: 2px solid #e6dcfa; /* light pastel border */
+    box-shadow: 0 0 10px #e6dcfa;
+}
+
+h2 {
+    color: #a85a72;
+    border-bottom: 2px solid #a85a72;
+    padding-bottom: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #e6dcfa; /* light pastel border */
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #dce5f5;
+}
+
+input, textarea {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background-color: #a85a72; /* light burgundy */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7d2e46; /* deeper burgundy on hover */
+}
+
+footer {
+    background-color: #a85a72; /* light burgundy */
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
